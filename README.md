@@ -1,6 +1,6 @@
 # Didhier Palacios — Infraestructura y Sistemas IT
 
-Técnico IT con +6 años de experiencia en soporte y administración de sistemas.  
+Técnico IT con +7 años de experiencia en soporte y administración de sistemas.  
 Especializado en entornos Windows, Active Directory y redes corporativas.  
 Actualmente cursando **ASIR (FP Superior)** y ampliando experiencia en infraestructura de red avanzada.
 
@@ -14,16 +14,16 @@ Actualmente cursando **ASIR (FP Superior)** y ampliando experiencia en infraestr
 `Windows 10/11` `Windows Server 2022` `Ubuntu Server`
 
 **Redes**
-`TCP/IP` `LAN/WAN` `DHCP` `DNS` `Firewall` `NAT` `OPNsense` `VLANs` `WireGuard VPN`
+`TCP/IP` `LAN/WAN` `DHCP` `DNS` `Firewall` `NAT` `OPNsense` `VLANs` `WireGuard VPN` `UniFi Network`
 
 **Directorio & Identidad**
 `Active Directory` `GPO` `DNS/DHCP corporativo` `OU Design` `PKI / CA interna`
 
-**Contenedores & Orquestación**
-`Kubernetes (k3s)` `Alta disponibilidad` `Longhorn` `Traefik`
+**Virtualización & Contenedores**
+`Docker` `Docker Compose`
 
 **Herramientas**
-`PowerShell` `Docker` `JIRA` `OTRS` `TeamViewer` `RDP` `Office 365`
+`PowerShell` `JIRA` `OTRS` `TeamViewer` `RDP` `Office 365`
 
 ---
 
@@ -35,10 +35,13 @@ Laboratorio doméstico construido con hardware físico real donde implemento y d
 
 | Capa | Tecnología | Estado |
 |---|---|---|
-| Nodos 1-3 | Lenovo M90q / M700 — Clúster Kubernetes (k3s) en alta disponibilidad | ✅ Operativo |
-| Servidor Windows | Lenovo M710 — Windows Server 2022 (Active Directory + CA interna) | ✅ Operativo |
+| usv01 | Lenovo M90q — Ubuntu Server + Docker | ✅ Operativo |
+| usv02 | Lenovo M710 — Ubuntu Server + Docker | ✅ Operativo |
+| Servidor Windows | Lenovo M700 — Windows Server 2022 (Active Directory + CA interna) | ✅ Operativo |
 | Firewall | Lenovo M700 — OPNsense | ✅ Operativo |
+| Almacenamiento | Lenovo M700 — TrueNAS | ✅ Operativo |
 | Switch principal | TP-Link SG608E | ✅ Operativo |
+| Red Wi-Fi | UniFi Network (AP gestionado, VLANs) | ✅ Operativo |
 | Segmentación | VLANs | ✅ Operativo |
 | Acceso remoto | VPN WireGuard | ✅ Operativo |
 | Laboratorio Cisco | Switches 2950 / 2960 | ✅ Operativo |
@@ -51,7 +54,7 @@ Laboratorio doméstico construido con hardware físico real donde implemento y d
 
 | Proyecto | Descripción | Estado |
 |---|---|---|
-| [DARNEYLAB](https://github.com/SOY-DIDHIER/DARNEYLAB) | Infraestructura IT completa: Active Directory + PKI interna, clúster Kubernetes (k3s) en alta disponibilidad, OPNsense y VPN WireGuard | 🔧 En progreso |
+| [DARNEYLAB](https://github.com/SOY-DIDHIER/DARNEYLAB) | Infraestructura IT completa: Active Directory + PKI interna, Docker sobre dos servidores, OPNsense, UniFi y VPN WireGuard | 🔧 En progreso |
 
 ---
 
