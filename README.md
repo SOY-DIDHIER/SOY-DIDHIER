@@ -39,7 +39,7 @@ Laboratorio doméstico construido con hardware físico real donde implemento y d
 | usv02 | Lenovo M710 — Ubuntu Server + Docker | ✅ Operativo |
 | Servidor Windows | Lenovo M700 — Windows Server 2022 (Active Directory + CA interna) | ✅ Operativo |
 | Firewall | Lenovo M700 — OPNsense | ✅ Operativo |
-| Almacenamiento | Lenovo M700 — TrueNAS | ✅ Operativo |
+| Almacenamiento | Lenovo M700 — TrueNAS | 🔧 Instalado, configurando discos |
 | Switch principal | TP-Link SG608E | ✅ Operativo |
 | Red Wi-Fi | UniFi Network (AP gestionado, VLANs) | ✅ Operativo |
 | Segmentación | VLANs | ✅ Operativo |
